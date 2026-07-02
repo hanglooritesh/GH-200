@@ -1,0 +1,10 @@
+name: GH200-Workflow
+
+on: push
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+     - name: Hello world
+       run: echo "Hello to the gh-200"
